@@ -1,0 +1,70 @@
+/* Estilos para el calendario */
+.calendar-container {
+    margin-bottom: 2rem;
+    min-height: 500px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+/* Estilos para los eventos en el calendario */
+.fc-event {
+    border-radius: 4px;
+    padding: 2px 4px;
+    margin: 1px 0;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.fc-event:hover {
+    transform: scale(1.02);
+    z-index: 10;
+}
+
+/* Estilos para los botones del calendario */
+.fc-button-primary {
+    background-color: #007bff !important;
+    border-color: #007bff !important;
+}
+
+.fc-button-primary:hover {
+    background-color: #0069d9 !important;
+    border-color: #0062cc !important;
+}
+
+.fc-button-primary:not(:disabled):active,
+.fc-button-primary:not(:disabled).fc-button-active {
+    background-color: #0062cc !important;
+    border-color: #005cbf !important;
+}
+
+/* Estilos para el día actual */
+.fc-day-today {
+    background-color: rgba(0, 123, 255, 0.1) !important;
+}
+
+/* Estilos para los tooltips */
+.tooltip-inner {
+    max-width: 300px;
+    padding: 8px 12px;
+    background-color: rgba(0, 0, 0, 0.85);
+    white-space: pre-line;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .fc-header-toolbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .fc-toolbar-chunk {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .calendar-container {
+        min-height: 400px;
+    }
+}

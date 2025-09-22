@@ -1,0 +1,68 @@
+/* Estilos para el footer */
+footer {
+    flex-shrink: 0;
+    background-color: #343a40;
+    color: white;
+    padding: 2rem 0;
+    margin-top: auto;
+}
+
+footer h5 {
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+footer a {
+    color: #9fcdff !important;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+footer .text-muted {
+    color: #b0b0b0 !important;
+}
+
+footer .text-muted a {
+    color: #9fcdff !important;
+}
+
+footer .list-unstyled a {
+    color: #9fcdff !important;
+    text-decoration: none;
+}
+
+footer .list-unstyled a:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+footer .text-muted a:hover {
+    color: #ffffff !important;
+}
+
+footer .list-unstyled li {
+    margin-bottom: 0.5rem;
+}
+
+footer .social-icon {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+    color: #9fcdff !important;
+    transition: all 0.3s ease;
+}
+
+footer .social-icon:hover {
+    color: #ffffff !important;
+    transform: translateY(-3px);
+}
+
+footer hr {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 1.5rem 0;
+}
